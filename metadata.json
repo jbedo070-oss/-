@@ -1,0 +1,6 @@
+{
+  "name": "يومية — حسابات المحل وقراءة دفتر المبيعات",
+  "description": "برنامج محاسبة يومية للمحلات يقرأ صور دفتر المبيعات المكتوب بخط اليد ويفصل المبيعات النقدية وإنستاباي والمحافظ ويخصم المصاريف لحساب الصافي ومطابقة الدرج.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

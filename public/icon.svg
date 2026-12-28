@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="يومية">
+  <rect width="512" height="512" rx="108" fill="#0f766e" />
+  <rect x="128" y="100" width="256" height="312" rx="28" fill="#ffffff" />
+  <rect x="164" y="148" width="184" height="24" rx="12" fill="#0f766e" />
+  <rect x="164" y="206" width="118" height="18" rx="9" fill="#94a3b8" />
+  <rect x="300" y="206" width="48" height="18" rx="9" fill="#10b981" />
+  <rect x="164" y="248" width="118" height="18" rx="9" fill="#94a3b8" />
+  <rect x="300" y="248" width="48" height="18" rx="9" fill="#6366f1" />
+  <rect x="164" y="290" width="118" height="18" rx="9" fill="#94a3b8" />
+  <rect x="300" y="290" width="48" height="18" rx="9" fill="#f43f5e" />
+  <rect x="164" y="340" width="184" height="28" rx="10" fill="#ccfbf1" />
+  <rect x="276" y="349" width="56" height="10" rx="5" fill="#0f766e" />
+</svg>
